@@ -1,0 +1,36 @@
+.buttons {
+  max-width: 446px;
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  border: 3px solid #1ed760;
+  border-radius: 65px;
+  padding: 39px 57px;
+  margin: 25px 0 195px 0;
+}
+
+.button {
+  width: 100px;
+  height: 100px;
+  background-color: #1ed760;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.active {
+  background-color: #1181f1;
+  transform: translateY(-10px);
+}
+
+.btnImg {
+  width: 50px;
+  height: 50px;
+}
+
+.logo {
+  width: 32px;
+  height: 32px;
+}
